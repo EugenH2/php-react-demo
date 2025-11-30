@@ -1,0 +1,100 @@
+.createArticleAside {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    /*align-items: center;*/
+    justify-content: center;
+    /*display: none;*/
+
+    width: 100%;
+    height: 100%;
+    left: 0;
+    /*10%*/
+    top: 0;
+    /*6rem;*/
+    z-index: 100;
+    /*overflow: auto;*/
+    /*padding:40% 0;*/
+
+
+    /*justify-content: space-between;*/
+    /*align-items: center;*/
+    /*padding: var(--space-standard-margin-half) var(--space-standard-margin);*/
+
+    background-color: var(--color-background-black);
+}
+
+.createArticle {
+    /*flex: 1;*/
+    /*display: flex;*/
+    /*flex-direction: column;
+    justify-content: center;
+    align-items: center;*/
+    /*padding: var(--space-standard-margin-half) var(--space-standard-margin);*/
+    /* padding: 1.875rem 9.375rem; */
+    
+    /*width: 20rem;*/
+    /*height: 5rem;*/
+
+    /*height: 40vh;*/
+    /*margin-top: 40vh;
+    margin-bottom: 40vh;*/
+    /*margin: 40vh 0;*/
+    /*min-height: 0;*/
+
+    
+    /*margin: 0 var(--space-standard-margin);*/
+    /*max-width: 47rem;*/
+    /*60rem*/
+    background-color: rgb(1 11 18 / 48%);
+}
+
+.createArticle form {
+
+    /*height: 80%;*/
+    /*margin: 50vh auto;*/
+    /*height: 40vh;*/
+
+    /*min-height: 0;*/
+
+}
+
+.editModalInput {
+    /*flex: 1;*/
+    width: 100%;
+    height: 50vh;
+    /*max-height: 100%;*/
+
+    margin: var(--space-standard-margin) 0;
+    padding: 0;
+
+    font-family: Arimo, serif;
+    font-size: inherit;
+    outline-width: 0;
+    border: none;
+    outline: none;
+    overflow: auto;
+    z-index: 102;
+    background-color: var(--color-blue-700);
+    color: rgb(187, 181, 181);
+}
+
+.createArticleAside .forumSidebarAside {
+    /*visibility: visible;*/
+    /*opacity: 0;*/
+    visibility: hidden;
+}
+
+.createArticleAside .contactsSidebarAside {
+    /*visibility: visible;*/
+    /*opacity: 0;*/
+    visibility: hidden;
+}
+
+@media (max-width: 850px),
+       (max-height: 400px) 
+{
+    .createArticleAside .forumSidebarAside {
+        display: none;
+    }
+}

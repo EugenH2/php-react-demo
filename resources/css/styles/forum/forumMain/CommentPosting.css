@@ -1,0 +1,30 @@
+.commentPostingDiv {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    margin: var(--space-standard-margin-half) 0 var(--space-standard-margin-half) 0rem;
+}
+
+.commentPostingDiv form {
+    flex: 1;
+    display: flex;
+}
+
+.commentPostingDiv input {
+    flex: 1;
+    outline-width: 0;
+    border: none;
+    outline: none;
+    background-color: rgba(25, 118, 210, 0.1);
+    color: rgb(187, 181, 181);
+
+    margin: 0.06rem 0 0 0.4rem;
+    padding: 0.46875rem 0.625rem;
+    border-radius: var(--border-radius-forumSidebarIconsHover);
+}
+
+.commentPostingDiv > form button {
+    display: none;
+}
+

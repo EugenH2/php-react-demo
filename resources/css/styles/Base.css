@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Arimo, serif;
+    /*Arimo*/
+    /*Heebo*/
+    /*Merriweather*/
+    /*Montserrat*/
+
+    --color-white-0: rgb(49, 41, 41);
+
+    --color-gray-300: rgb(78, 76, 76); /*y*/
+    --color-gray-400: rgb(36, 32, 32); /*<---*/  
+    --color-gray-1000: rgb(10, 9, 9); /*y*/
+
+    --color-background-black: rgba(44, 40, 40, 0.8); /*85*/
+    --color-background-black-darker: rgba(43, 38, 38, 0.85);
+
+    --color-blue-800: rgb(2, 12, 46);
+    --color-blue-750: rgba(227, 17, 31, 0.799);
+    --color-blue-700: rgb(1, 11, 18);
+    --color-blue-400: rgb(232, 240, 241);
+    --color-blue-200: rgb(191, 193, 202);
+    --color-background: rgb(164, 180, 179);
+
+    --color-blue-500: rgb(255, 255, 255); --color-blue-old-500: rgb(141, 151, 152);
+    --color-blue-600: rgb(5, 40, 44);
+    --color-blue-150: rgb(241, 251, 252);
+    
+    --colorgrad-blue-200: linear-gradient(0deg, rgb(234, 247, 246), rgb(213, 219, 218));
+
+    --color-green-700: rgb(2, 19, 15);
+    --color-green-600: rgb(27, 33, 3);
+    
+    --color-red-500: rgb(49, 16, 7);
+
+    --colorshadow-img1: 2px 4px 8px rgb(39, 36, 36);
+
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.7rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-7: 1.7rem;
+    --space-8: 2rem;
+    --space-standard-margin: 1.0rem;
+    --space-standard-margin-half: 0.5rem;
+
+    --border-radius-small: 4px;
+    --border-radius-medium: 6px;
+    --border-radius-big: 8px;
+    --border-radius-verybig: 10px;
+    --border-radius-mainstyle: 15px;
+    --border-radius-forumSidebarIconsHover: 10px;
+
+    --shadow-medium: 0 2px 8px rgba(12, 12, 12, 0.2);
+}
+
+body {
+    color:blanchedalmond;
+    margin: 0;
+    /*background-color: var(--color-background);*/
+    /*color: var(--color-blue-800);*/
+    /*font-weight: 700;*/
+    /*font-size: 14px;*/
+    /*font-size: 0.875rem;*/
+    background-color: var(--color-blue-700);
+    /*margin: 0;*/
+    /*background-image: url(/ocean.jpg);*/
+    /*background-position: center;*/
+    /*background-size: cover;*/
+
+    /*-webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;*/
+    -webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: antialiased;
+	-font-smoothing: antialiased;
+}
+
+main {
+    /*width: 90%;
+    max-width: 50rem;
+    margin: auto;*/
+    margin: 0;
+}
+
+ul, ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: blanchedalmond;
+    font-weight: 700;
+    font-size: 1.1rem;
+    /*-transform: uppercase;*/
+    /*font-family: Heebo, serif;*/
+}
+
+.btn {
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    padding: var(--space-2) var(--space-6);
+    background-color: var(--color-blue-200);
+    color: var(--color-blue-800);
+    border: 1px solid var(--color-blue-800);
+    border-radius: var(--border-radius-small);
+}
+
+.btn:hover,
+.btn:active {
+    background-color: var(--color-background);
+}
+
+.btn-alt {
+    border: none;
+    /*color: var(--color-gray-400);*/
+}
+
+/*.btn-alt:hover,
+.btn-alt:active {
+    color: var(--color-blue-800);
+    background-color: var(--color-blue-200);
+}*/
+
+.alert1 {
+    display: flex;
+    justify-content: center;
+    
+    border-radius: var(--border-radius-small);
+    background-color: var(--color-blue-400);
+    color: var(--color-red-500);
+    margin: 0;
+    padding: var(--space-1) 0;
+    font-size: 0.9rem;
+}
+
+.alert h2 {
+    font-size: 1rem;
+    margin: var(--space-2) 0;
+    text-transform: uppercase;
+}
+
+.alert p {
+    margin: var(--space-2) 0;
+}

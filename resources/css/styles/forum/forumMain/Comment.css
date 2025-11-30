@@ -1,0 +1,47 @@
+.commentMainTiles {
+    box-shadow: none;
+    border: none;
+
+    /*background-color: rgb(240, 242, 245);*/
+    /*background-color: rgba(238, 242, 245, 0.988);*/
+
+    width: fit-content;
+    margin: var(--space-standard-margin-half) 0 0;
+    padding: var(--space-standard-margin-half) var(--space-standard-margin-half) 0 var(--space-standard-margin-half);
+}
+
+.commentMainTiles .topInfoForumMainTiles h3 {
+    color: rgb(120 129 158);
+    margin: 0;
+    font-size: 0.875rem;
+}
+
+.bottomCommentMainTilesP {
+    max-height: 25.4rem;
+    overflow: hidden;
+    
+    margin: var(--space-standard-margin-half) 0;
+    
+    /*font-weight: 400;*/
+    white-space: pre-wrap;
+    color:rgb(187, 181, 181);
+}
+
+
+
+.expandForumMainTiles {
+    align-items: center;
+    text-align: center;
+    position: relative;
+    bottom: 5px;
+    
+    margin: 0;
+
+    font-weight: 700;
+    font-size: 0.875rem;
+    color: var(--color-blue-800);
+    cursor: pointer;
+}
+
+
+

@@ -1,0 +1,15 @@
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    width: 99%;
+    margin-top: 0.8rem;
+}
+
+.pagination a {
+    font-size: 0.9rem;
+}
+
+.pagination span {
+    font-size: 0.9rem;
+}
